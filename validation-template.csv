@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records accepted; validation passes,24 records checked; validation passes,PASS,python -m unittest discover -s tests -v
+T02,Missing or empty input,Validation fails and identifies missing duration_seconds,Validation fails and identifies missing duration_seconds,PASS,tests/test_validation.py::test_missing_input_value_fails
+T03,Constraint violation,Validation fails and identifies unsupported stage,Validation fails and identifies unsupported stage,PASS,tests/test_validation.py::test_constraint_violation_fails

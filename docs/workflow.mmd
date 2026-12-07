@@ -1,0 +1,12 @@
+flowchart TD
+    A[Create feature branch] --> B[Edit code or documentation]
+    B --> C[Run local validation and tests]
+    C --> D{All checks pass?}
+    D -- No --> B
+    D -- Yes --> E[Commit and push feature branch]
+    E --> F[Open Pull Request to main]
+    F --> G[Review changes and CI checks]
+    G --> H{Approved?}
+    H -- No --> B
+    H -- Yes --> I[Merge to main]
+    I --> J[Create version tag / release]
