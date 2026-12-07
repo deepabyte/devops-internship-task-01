@@ -71,3 +71,29 @@ The GitHub Actions workflow in `.github/workflows/validate.yml` runs the CSV val
 - The input records are fictional practice data only.
 - The GitHub branch protection rule must be enabled manually in repository settings; a workflow file alone does not protect a branch.
 - This repository does not connect to real accounts, deployment environments, or production systems.
+## DevOps Repository Workflow
+
+This project demonstrates a basic DevOps repository workflow.
+
+### Tools Used
+- Python
+- Git
+- GitHub
+- GitHub Actions
+
+### Project Features
+- CSV data validation
+- Input validation
+- Automated test cases
+- Git branch workflow
+- Protected release path
+
+### Validation
+The project contains 24 synthetic records.
+Three validation test cases are included:
+1. Normal input
+2. Missing input
+3. Constraint violation
+
+### Workflow
+Feature Branch → Pull Request → Review → Main Branch
